@@ -1,35 +1,35 @@
 {
   "regulator-warnings.csv": {
-    "bytes": 3500982,
-    "fetchedAt": "2026-11-24T06:17:06Z",
-    "rows": 11314,
-    "sha256": "8790f66113446ccc455acc50004de340902878920692ccff542e8d18eb7080cc",
+    "bytes": 3505258,
+    "fetchedAt": "2026-12-01T06:17:03Z",
+    "rows": 11328,
+    "sha256": "b9d932a585f9cd299445e616922c3d6159f243cdcf8965363973c91a90540c5a",
     "sourceUrl": "https://scamencyclopedia.org/data/regulator-warnings.csv"
   },
   "regulator-warnings.json": {
-    "bytes": 4753779,
-    "fetchedAt": "2026-11-24T06:17:06Z",
-    "sha256": "bbc07f983e0f6207de6ca0fe145f1cb6492ccf383aebe54833f44e277ddf0129",
+    "bytes": 4759613,
+    "fetchedAt": "2026-12-01T06:17:03Z",
+    "sha256": "7603e9d37fc6ce7d85dc4926c3cbaa42a438d67cb733993d443545e67e46e11e",
     "sourceUrl": "https://scamencyclopedia.org/data/regulator-warnings.json"
   },
   "scam-statistics.csv": {
     "bytes": 214964,
-    "fetchedAt": "2026-11-24T06:17:06Z",
+    "fetchedAt": "2026-12-01T06:17:03Z",
     "rows": 520,
     "sha256": "e9da9f283ea70d9a31e8a0728485a8b4b2e713c114f2e633776589599cd5b093",
     "sourceUrl": "https://scamencyclopedia.org/data/scam-statistics.csv"
   },
   "scam-taxonomy.csv": {
     "bytes": 259997,
-    "fetchedAt": "2026-11-24T06:17:06Z",
+    "fetchedAt": "2026-12-01T06:17:03Z",
     "rows": 1037,
     "sha256": "10b81fb8e942c8f8f09211612a6895fedd09602684ea079bc281e18f0b3f0106",
     "sourceUrl": "https://scamencyclopedia.org/data/scam-taxonomy.csv"
   },
   "threat-aggregates.json": {
-    "bytes": 3297,
-    "fetchedAt": "2026-11-24T06:17:06Z",
-    "sha256": "0cf6d1a549326f3312c42b5b072d46e905e2b4ae2ceda4e4302bf87eb9233780",
+    "bytes": 3298,
+    "fetchedAt": "2026-12-01T06:17:03Z",
+    "sha256": "c86c51c045028b9ea272ff2e118950421733c20a0ec04acabadffe2eecdd2f8c",
     "sourceUrl": "https://scamencyclopedia.org/data/threat-aggregates.json"
   }
 }

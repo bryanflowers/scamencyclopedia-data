@@ -1,6 +1,6 @@
 {
   "dataset": "threat-aggregates",
-  "snapshotDate": "2026-11-23",
+  "snapshotDate": "2026-11-30",
   "generatedFrom": "https://scamencyclopedia.org/data",
   "license": "CC-BY 4.0 for this compilation; each source row carries its own licence/attribution string which must be preserved.",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -10,10 +10,10 @@
     {
       "name": "abuse.ch URLhaus",
       "metric": "Malicious URLs reported in the last ~30 days",
-      "value": "103,626 malicious URLs (rolling 30-day feed)",
+      "value": "33,373 malicious URLs (rolling 30-day feed)",
       "url": "https://urlhaus.abuse.ch/",
       "license": "abuse.ch URLhaus, free community data. Aggregate count shown with attribution.",
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-11-30"
     },
     {
       "name": "MetaMask eth-phishing-detect",
@@ -21,15 +21,15 @@
       "value": "198,096 blocklisted domains (+ 8 high-risk lookalikes)",
       "url": "https://github.com/MetaMask/eth-phishing-detect",
       "license": "Open-source blocklist (MetaMask). Aggregate count shown with attribution.",
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-11-30"
     },
     {
       "name": "FishFish",
       "metric": "Live phishing & scam domains on the FishFish community blocklist",
-      "value": "44,067 flagged domains",
+      "value": "42,888 flagged domains",
       "url": "https://fishfish.gg/",
       "license": "FishFish community data (keyless API). Aggregate count shown with attribution.",
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-11-30"
     },
     {
       "name": "Phishing.Database",
@@ -37,29 +37,29 @@
       "value": "392,178 active phishing domains",
       "url": "https://github.com/mitchellkrogza/Phishing.Database",
       "license": "MIT-licensed community dataset. Aggregate count shown with attribution.",
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-11-30"
     },
     {
       "name": "CISA Known Exploited Vulnerabilities (KEV)",
       "metric": "Actively-exploited software vulnerabilities catalogued by US CISA",
-      "value": "1,790 catalogued (latest added 2026-11-20)",
+      "value": "1,806 catalogued (latest added 2026-11-27)",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "license": "US Government public domain (count via the NVD hasKev filter).",
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-11-30"
     },
     {
       "name": "Have I Been Pwned",
       "metric": "Known data breaches feeding phishing & impersonation scams",
-      "value": "1,055 breaches tracked, ~17.9 billion accounts exposed (latest: Bromcom, added 2026-11-23)",
+      "value": "1,056 breaches tracked, ~17.9 billion accounts exposed (latest: Decathlon, added 2026-11-29)",
       "url": "https://haveibeenpwned.com/",
       "license": "Have I Been Pwned breach directory (public API). Aggregate counts shown with attribution.",
-      "fetchedAt": "2026-11-23"
+      "fetchedAt": "2026-11-30"
     }
   ],
   "failures": [],
   "breaches": {
-    "total": 1055,
-    "updatedAt": "2026-11-23",
+    "total": 1056,
+    "updatedAt": "2026-11-30",
     "source": "https://haveibeenpwned.com/",
     "note": "Aggregate count of breaches catalogued by Have I Been Pwned; no breach contents are republished."
   }
